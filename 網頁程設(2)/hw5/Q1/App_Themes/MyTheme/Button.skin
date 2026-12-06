@@ -1,0 +1,2 @@
+﻿<asp:Button runat="server" SkinID="RootButton" BackColor="#F4A940" ForeColor="Maroon" Font-Bold="true"  />
+<asp:Button runat="server" SkinID="PathButton" BackColor="Maroon" ForeColor="White" Font-Bold="true"  />

@@ -1,0 +1,5 @@
+﻿<asp:Label runat="server" ForeColor="Black" Font-Bold="true"/>
+
+<asp:Label runat="server" SkinID="Green" ForeColor="Green"/>
+<asp:Label runat="server" SkinID="Red" ForeColor="Red"/>
+<asp:Label runat="server" SkinID="Blue" ForeColor="Blue"/>
